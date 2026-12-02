@@ -33,9 +33,9 @@ payment method for the cart total.
 
 ```sh
 # Alice, succeeds
-curl -i -X POST http://localhost:5000/carts/c1c1c1c1-c1c1-c1c1-c1c1-c1c1c1c1c1c1/payments
+curl -i -X POST http://localhost:5000/carts/{cart_id}/payments
 # Bob, card refused
-curl -i -X POST http://localhost:5000/carts/c2c2c2c2-c2c2-c2c2-c2c2-c2c2c2c2c2c2/payments
+curl -i -X POST http://localhost:5000/carts/{cart_id}/payments
 ```
 
 | Outcome | Status | Body |
